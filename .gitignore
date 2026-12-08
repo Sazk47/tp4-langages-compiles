@@ -1,0 +1,9 @@
+# Binaires compiles
+buffer
+etudiant
+fiche
+tableau
+*.o
+*.out
+*.exe
+
